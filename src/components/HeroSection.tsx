@@ -157,7 +157,7 @@ const HeroSection = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.7, duration: 0.6 }}
               >
-                MCA student passionate about building innovative software solutions. 
+                MCA graduate passionate about building innovative software solutions.
                 Eager to learn, adapt, and contribute to meaningful projects across the IT industry.
               </motion.p>
 

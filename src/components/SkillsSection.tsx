@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code, Database, Terminal, Globe, Cpu, Shield } from "lucide-react";
+import { Code, Database, Terminal, Globe, Cpu, Shield, Smartphone } from "lucide-react";
 import { AnimatedSection, staggerContainer, staggerItem } from "./AnimatedSection";
 
 const skillCategories = [
@@ -8,6 +8,7 @@ const skillCategories = [
   { title: "Tools & IDEs", icon: Terminal, skills: ["VS Code", "Eclipse", "Power BI", "Git", "MySQL Workbench"] },
   { title: "Web Technologies", icon: Globe, skills: ["Flask", "Streamlit", "REST APIs", "Tomcat Apache"] },
   { title: "AI & ML", icon: Cpu, skills: ["Hugging Face", "Google Gemini", "NLP", "Transformers"] },
+  { title: "Mobile Development", icon: Smartphone, skills: ["Flutter", "Dart"] },
   { title: "Systems & Security", icon: Shield, skills: ["Linux", "Windows", "Networking", "TCP/IP", "CCNA"] },
 ];
 

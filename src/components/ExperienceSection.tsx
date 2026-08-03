@@ -8,7 +8,7 @@ const experiences = [
   { company: "Renu Communication & Transact BPO", role: "Customer Executive", duration: "6 months", description: "Customer service and data entry operations." },
 ];
 
-const certifications = ["Java Course - Udemy", "Microsoft Power BI - Infosys Springboard", "CCNA - Rooman Technologies (PMKVY)", "Cyber Security - NASSCOM Foundation", "Machine Learning - Infosys Springboard"];
+const certifications = ["Flutter Mobile Development - Tutedude", "Java Course - Udemy", "Microsoft Power BI - Infosys Springboard", "CCNA - Rooman Technologies (PMKVY)", "Cyber Security - NASSCOM Foundation", "Machine Learning - Infosys Springboard"];
 
 const achievements = ["AI project shortlisted in college exhibition", "Full marks in Artificial Intelligence (BCA)", "Student Club Coordinator"];
 

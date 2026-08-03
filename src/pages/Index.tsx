@@ -17,16 +17,16 @@ const Index = () => {
         <title>Niranjan G | Software Developer Portfolio</title>
         <meta
           name="description"
-          content="Portfolio of Niranjan G - MCA student passionate about software development, web technologies, and innovative IT solutions. Explore my projects and skills."
+          content="Portfolio of Niranjan G - MCA graduate passionate about software development, web technologies, and innovative IT solutions. Explore my projects and skills."
         />
         <meta
           name="keywords"
-          content="Niranjan G, Portfolio, Software Developer, Web Developer, MCA Student, Bengaluru, India, IT Professional, Blog, Technical Articles"
+          content="Niranjan G, Portfolio, Software Developer, Web Developer, MCA Graduate, Bengaluru, India, IT Professional, Blog, Technical Articles"
         />
         <meta property="og:title" content="Niranjan G | Software Developer" />
         <meta
           property="og:description"
-          content="MCA student passionate about building innovative software solutions. Explore my projects and skills."
+          content="MCA graduate passionate about building innovative software solutions. Explore my projects and skills."
         />
         <meta property="og:type" content="website" />
         <link rel="canonical" href="https://niranjan-portfolio.com" />

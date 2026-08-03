@@ -3,15 +3,15 @@ import { GraduationCap, MapPin, Briefcase, Star, ArrowUpRight, Terminal, Code } 
 import { AnimatedSection, staggerContainer, staggerItem } from "./AnimatedSection";
 
 const education = [
-  { degree: "Masters of Computer Application", institution: "CMR Institute of Technology, Bangalore", year: "2024 - 2026", grade: "8.46 CGPA", current: true },
+  { degree: "Masters of Computer Application", institution: "CMR Institute of Technology, Bangalore", year: "2024 - 2026", grade: "8.60 CGPA", current: false },
   { degree: "Bachelors of Computer Application", institution: "Vivekananda Institute of Management", year: "2021 - 2024", grade: "8.56 CGPA", current: false },
 ];
 
 const highlights = [
-  { icon: GraduationCap, label: "Education", value: "MCA Student" },
+  { icon: GraduationCap, label: "Education", value: "MCA Graduate" },
   { icon: MapPin, label: "Location", value: "Bengaluru" },
   { icon: Briefcase, label: "Experience", value: "4+ Years" },
-  { icon: Star, label: "Status", value: "Open to Work" },
+  { icon: Star, label: "Status", value: "Open to IT / IT+Non-IT Roles" },
 ];
 
 const AboutSection = () => {
@@ -35,7 +35,7 @@ const AboutSection = () => {
         <div className="grid lg:grid-cols-12 gap-16">
           <AnimatedSection delay={0.1} className="lg:col-span-7">
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed mb-12">
-              <p>I'm an aspiring MCA student with a strong foundation in computer applications and programming. I'm eager to enhance my technical and problem-solving skills through hands-on experience.</p>
+              <p>I'm an MCA graduate with a strong foundation in computer applications and programming. I'm eager to enhance my technical and problem-solving skills through hands-on experience.</p>
               <p>My journey has taken me through various domains including web development, AI/ML projects, and software engineering.</p>
               <p>I'm passionate about applying my knowledge in real-world projects and making meaningful contributions to the tech industry.</p>
             </div>

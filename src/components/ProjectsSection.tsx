@@ -4,6 +4,7 @@ import { AnimatedSection, staggerContainer, staggerItem } from "./AnimatedSectio
 import dnrScreenshot from "@/assets/dnr-pestcontrol-screenshot.png";
 import aiTutorScreenshot from "@/assets/ai-tutor-screenshot.png";
 import youtubeSummarizerScreenshot from "@/assets/youtube-summarizer-screenshot.png";
+import aonecarepestScreenshot from "@/assets/aonecarepest-screenshot.png";
 
 interface Project {
   title: string;
@@ -20,10 +21,10 @@ interface Project {
 const projects: Project[] = [
   {
     title: "DNR Pest Control",
-    description: "A complete business website for a professional pest control company. Built with modern web technologies featuring service showcases, enquiry forms, WhatsApp integration, and mobile-first responsive design. Optimized for search engines and currently serving real customers.",
+    description: "A business website for an ISO 9001:2015 certified pest control company with 10+ years of experience and 1000+ customers served. Includes service pages for residential, commercial, termite, and 24/7 emergency treatments, an online booking system with integrated payments, careers and FAQ sections, and a trusted-clients showcase featuring ESIC, FCI, HAL, and MS Ramaiah Hospital. Optimized for search engines and currently serving real customers.",
     icon: Bug,
-    tags: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "SEO", "Google Analytics"],
-    highlights: ["Mobile Responsive", "WhatsApp Integration", "Contact Forms", "Service Listings", "Google Maps"],
+    tags: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "SEO", "Payment Gateway", "Google Analytics"],
+    highlights: ["Online Booking & Payments", "24/7 Emergency Service", "ISO 9001:2015 Certified", "Careers & FAQ Pages", "WhatsApp Integration"],
     number: "01",
     liveUrl: "https://www.dnrpestcontrol.in",
     githubUrl: null,
@@ -50,6 +51,17 @@ const projects: Project[] = [
     liveUrl: null,
     githubUrl: "#",
     screenshot: youtubeSummarizerScreenshot,
+  },
+  {
+    title: "A One Care Pest Control",
+    description: "A multi-page business website for a government-approved pest control company in Bengaluru. Features a treatments showcase covering 9 pest categories, an FAQ section, click-to-call and WhatsApp CTAs, and an embedded map for the service area. Optimized for search engines and currently serving real customers.",
+    icon: Bug,
+    tags: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "SEO", "Google Analytics"],
+    highlights: ["Mobile Responsive", "WhatsApp Integration", "Contact Forms", "Service Listings", "Google Maps"],
+    number: "04",
+    liveUrl: "https://aonecarepest.in",
+    githubUrl: null,
+    screenshot: aonecarepestScreenshot,
   },
 ];
 

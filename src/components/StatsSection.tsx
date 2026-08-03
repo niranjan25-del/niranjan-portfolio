@@ -5,8 +5,8 @@ import { Shield, Code, Award, GraduationCap } from "lucide-react";
 const stats = [
   { value: 4, suffix: "+", label: "Years Experience", icon: Shield },
   { value: 10, suffix: "+", label: "Projects Built", icon: Code },
-  { value: 5, suffix: "", label: "Certifications", icon: Award },
-  { value: 8.5, suffix: "", label: "Current CGPA", icon: GraduationCap },
+  { value: 6, suffix: "", label: "Certifications", icon: Award },
+  { value: 8.6, suffix: "", label: "CGPA", icon: GraduationCap },
 ];
 
 const StatsSection = () => {
